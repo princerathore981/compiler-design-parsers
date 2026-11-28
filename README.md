@@ -157,9 +157,10 @@ Input is REJECTED by the grammar
 ## Author
 
 **Prince Rathore**
+**2472170**
 B.Tech, Computer Science & Engineering
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@princerathore981](https://github.com/princerathore981)
 
 ---
 
