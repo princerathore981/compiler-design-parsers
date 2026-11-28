@@ -81,7 +81,7 @@ python --version
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<your-username>/compiler-design-parsers.git
+   git clone https://github.com/princerathore981/compiler-design-parsers.git
    cd compiler-design-parsers
    ```
 
